@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **OpenMediaProject is archived and no longer maintained. Please use [HolyArrs](https://github.com/HolyArrs/HolyArrs)**, one self-hosted app for your shows, movies and music.
+>
+> There will be no more releases, bug fixes or security fixes.
+
 <p align="center">
   <a href="https://github.com/jaydenrasmussen/OpenMediaProject/releases/latest" title="Download the latest release">
     <img src="assets/banner.png" alt="OpenMediaProject: the Discover page, with a trending series as the banner" width="100%">
